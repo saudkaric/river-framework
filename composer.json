@@ -1,0 +1,26 @@
+{
+    "name": "river/framework",
+    "description": "River: a small PHP framework (routing, ORM, queue, scheduler, mail, validation, testing helpers).",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.3",
+        "ext-ctype": "*",
+        "ext-fileinfo": "*",
+        "ext-json": "*",
+        "ext-mbstring": "*",
+        "ext-pdo": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "River\\Core\\": "src/"
+        },
+        "files": ["src/helpers.php"]
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-main": "1.0.x-dev"
+        }
+    },
+    "minimum-stability": "stable"
+}
